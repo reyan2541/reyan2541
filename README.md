@@ -43,16 +43,16 @@ and language, then ship the APIs, web and mobile apps that put them in front of 
       <sub>PyTorch · MediaPipe · OpenCV · Gradio</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/reyan2541/PGM"><img src="assets/PGM.png" alt="MRF vs CRF-RNN vs U-Net"/></a>
-      <b><a href="https://github.com/reyan2541/PGM">MRF vs CRF-RNN vs U-Net</a></b><br/>
+      <a href="https://github.com/reyan2541/pgm-image-segmentation"><img src="assets/PGM.png" alt="MRF vs CRF-RNN vs U-Net"/></a>
+      <b><a href="https://github.com/reyan2541/pgm-image-segmentation">MRF vs CRF-RNN vs U-Net</a></b><br/>
       Research comparing classical graphical models with deep hybrids for semantic segmentation on PASCAL VOC.<br/>
       <sub>PyTorch · pgmpy · U-Net · CRF-RNN</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/reyan2541/robotics-final"><img src="assets/robotics-final.png" alt="Indoor Delivery Robot"/></a>
-      <b><a href="https://github.com/reyan2541/robotics-final">Indoor Delivery Robot</a></b><br/>
+      <a href="https://github.com/reyan2541/ros2-indoor-delivery-robot"><img src="assets/robotics-final.png" alt="Indoor Delivery Robot"/></a>
+      <b><a href="https://github.com/reyan2541/ros2-indoor-delivery-robot">Indoor Delivery Robot</a></b><br/>
       Autonomous delivery in Gazebo with ROS 2 Jazzy and Nav2, benchmarking NavFn against SMAC planners.<br/>
       <sub>ROS 2 · Nav2 · Gazebo · Python</sub>
     </td>
@@ -65,14 +65,14 @@ and language, then ship the APIs, web and mobile apps that put them in front of 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/reyan2541/dashboard-Neo4j"><img src="assets/dashboard-Neo4j.png" alt="Neo4j Analytics Dashboard"/></a>
-      <b><a href="https://github.com/reyan2541/dashboard-Neo4j">Neo4j Analytics Dashboard</a></b><br/>
+      <a href="https://github.com/reyan2541/neo4j-analytics-dashboard"><img src="assets/dashboard-Neo4j.png" alt="Neo4j Analytics Dashboard"/></a>
+      <b><a href="https://github.com/reyan2541/neo4j-analytics-dashboard">Neo4j Analytics Dashboard</a></b><br/>
       React dashboard on a Flask REST API, querying a Neo4j graph of customers, orders and games with Cypher.<br/>
       <sub>React · Flask · Neo4j</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/reyan2541/ethiopia_ai_ws"><img src="assets/ethiopia_ai_ws.png" alt="Traveling Ethiopia AI Search"/></a>
-      <b><a href="https://github.com/reyan2541/ethiopia_ai_ws">Traveling Ethiopia: AI Search</a></b><br/>
+      <a href="https://github.com/reyan2541/traveling-ethiopia-ai-search"><img src="assets/ethiopia_ai_ws.png" alt="Traveling Ethiopia AI Search"/></a>
+      <b><a href="https://github.com/reyan2541/traveling-ethiopia-ai-search">Traveling Ethiopia: AI Search</a></b><br/>
       BFS, DFS, uniform-cost, A* and minimax over Ethiopian cities, with an interactive visualizer and ROS 2 demo.<br/>
       <sub>Python · Search algorithms · ROS 2</sub>
     </td>
@@ -86,11 +86,11 @@ and language, then ship the APIs, web and mobile apps that put them in front of 
 | Project | What it is | Stack |
 |---|---|---|
 | [Tic-Tac-Toe Minimax AI](https://github.com/reyan2541/minimax-tictactoe-ai) | Unbeatable game agent with alpha-beta pruning | Python · Tkinter |
-| [Diabetes Risk Classification](https://github.com/reyan2541/classification_assignment-) | Full 11-step ML process; tuned Random Forest, 79.2% accuracy | scikit-learn |
-| [Boston House Price Prediction](https://github.com/reyan2541/houseprice_regression) | Five regressors compared, served with Streamlit | scikit-learn · Streamlit |
-| [Aora: Video Sharing App](https://github.com/reyan2541/React_native_first) | Cross-platform mobile app with Appwrite auth | React Native · Expo |
-| [Flask To-Do App](https://github.com/reyan2541/Flask-Todo) | CRUD task manager | Flask · SQLAlchemy |
-| [Sorting Algorithm Benchmark](https://github.com/reyan2541/advanced_Algorithm) | Empirical study of five sorting algorithms | Java |
+| [Diabetes Risk Classification](https://github.com/reyan2541/diabetes-risk-classification) | Full 11-step ML process; tuned Random Forest, 79.2% accuracy | scikit-learn |
+| [Boston House Price Prediction](https://github.com/reyan2541/boston-house-price-prediction) | Five regressors compared, served with Streamlit | scikit-learn · Streamlit |
+| [Aora: Video Sharing App](https://github.com/reyan2541/aora-video-sharing-app) | Cross-platform mobile app with Appwrite auth | React Native · Expo |
+| [Flask To-Do App](https://github.com/reyan2541/flask-todo-app) | CRUD task manager | Flask · SQLAlchemy |
+| [Sorting Algorithm Benchmark](https://github.com/reyan2541/sorting-algorithm-benchmark) | Empirical study of five sorting algorithms | Java |
 | [Responsive Landing Page](https://github.com/reyan2541/PRODIGY_WD_01) · [Portfolio v1](https://github.com/reyan2541/PRODIGY_WD_05) | Prodigy InfoTech internship tasks | HTML · CSS · JS |
 
 </details>
