@@ -113,14 +113,10 @@ and language, then ship the APIs, web and mobile apps that put them in front of 
 
 ---
 
-### 📊 GitHub activity
+### 📊 Languages across my public work
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=reyan2541&show_icons=true&hide_border=true&theme=transparent&title_color=10b981&icon_color=10b981&text_color=8b98a9&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reyan2541&layout=compact&hide_border=true&theme=transparent&title_color=10b981&text_color=8b98a9&langs_count=8" alt="Top languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=reyan2541&hide_border=true&theme=transparent&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=8b98a9&dates=8b98a9" alt="GitHub streak"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reyan2541&layout=compact&hide_border=true&theme=transparent&title_color=10b981&text_color=8b98a9&langs_count=8&custom_title=Most%20used%20languages" alt="Top languages"/>
 </p>
 
 ---
